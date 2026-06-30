@@ -1,0 +1,14 @@
+# Vivado and ModelSim temporary outputs
+*.log
+*.jou
+*.str
+*.dir/
+*.pb
+*.wix
+*.vcd
+*.out
+.Xil/
+
+# OS specific files
+Thumbs.db
+.DS_Store
